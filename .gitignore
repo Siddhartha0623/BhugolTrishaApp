@@ -1,0 +1,41 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+.flutter-*
+coverage/
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/release/
+*.jks
+*.keystore
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+serviceAccountKey.json
+firebase-adminsdk-*.json
+google-services.json
+GoogleService-Info.plist
+
+# Node.js / Next.js
+node_modules/
+.next/
+dist/
+out/
+
+# Logs
+*.log
+npm-debug.log*
